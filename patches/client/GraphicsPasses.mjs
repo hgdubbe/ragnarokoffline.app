@@ -253,6 +253,10 @@ export function actorShadowsSupported() {
     return typeof MapHooks?.actorShadows === 'function';
 }
 
+export function actorColorSupported() {
+    return typeof MapHooks?.actorColor === 'function';
+}
+
 /** The map's point lights, for a plugin that wants them itself. */
 export function mapLights() {
 	const scene = PostProcess.scene;
